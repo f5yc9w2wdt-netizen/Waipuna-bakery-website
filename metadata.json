@@ -1,0 +1,6 @@
+{
+  "name": "Waipuna Bakery",
+  "description": "A premium marketing website for Waipuna Bakery in Mount Wellington, Auckland, serving freshly baked pies, breads, sweet treats, filled rolls, and barista coffee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
